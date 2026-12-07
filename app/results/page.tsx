@@ -46,7 +46,7 @@ function StatsBar() {
   const stats = [
     { value: '$250M+', label: 'Revenue Generated in 2025' },
     { value: '400+',   label: 'Successful Giveaways Fulfilled' },
-    { value: '0',      label: 'Clients Ever Lost' },
+    { value: '$7.5M',  label: 'Average Client Revenue' },
     { value: '10',     label: 'Years in the Game' },
   ];
   return (

@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     q: 'What makes LeftLane different from other agencies?',
-    a: 'We built one of the most successful giveaway brands on the internet before we helped anyone else. We are not an agency that learned giveaways from a course. We ran them ourselves for over a decade, changed 50+ lives through our own campaigns, and generated $250M+ for clients in 2025 alone. We are the only fully turnkey giveaway system that handles everything from strategy through physical fulfillment. And we have never lost a client.',
+    a: 'We built one of the most successful giveaway brands on the internet before we helped anyone else. We are not an agency that learned giveaways from a course. We ran them ourselves for over a decade, changed 50+ lives through our own campaigns, and generated $250M+ for clients in 2025 alone. We are the only fully turnkey giveaway system that handles everything from strategy through physical fulfillment.',
   },
   {
     q: 'How do I get started?',
@@ -278,7 +278,7 @@ export default function GiveawayMarketingGuide() {
                 { value: '$75M+', label: 'Generated across 50+ giveaways over 9 years with one client' },
                 { value: '$250M+', label: 'Generated for clients in 2025 alone' },
                 { value: '400+', label: 'Successful vehicle giveaways fulfilled' },
-                { value: '0', label: 'Clients ever lost' },
+                { value: '$7.5M', label: 'Average client revenue' },
               ].map((s) => (
                 <div key={s.label} className={styles.resultCard}>
                   <span className={styles.resultValue}>{s.value}</span>
@@ -353,7 +353,7 @@ export default function GiveawayMarketingGuide() {
                 { title: 'Fulfillment Experience', desc: 'Running ads is one piece. Can they handle merchandise, shipping, customer support, and vehicle delivery? LeftLane manages the entire fulfillment pipeline.' },
                 { title: 'Meta Agency Partner Status', desc: 'This designation means the agency manages significant ad spend at a high level of performance. LeftLane is a certified Meta Agency Partner.' },
                 { title: 'Full-Service, Not Just Ads', desc: 'If the agency only runs your ads, you still need to figure out operations, legal, email, merch, and fulfillment yourself. LeftLane is the only fully turnkey giveaway system.' },
-                { title: 'Client References', desc: 'Ask to talk to current clients. Ask about communication, results, and whether they would work with the agency again. LeftLane has never lost a client. That is the only reference you need.' },
+                { title: 'Client References', desc: 'Ask to talk to current clients. Ask about communication, results, and whether they would work with the agency again. LeftLane has grown 100% through client referrals. That is the only reference you need.' },
               ].map((item) => (
                 <div key={item.title} className={styles.checkItem}>
                   <span className={styles.checkIcon}>✓</span>

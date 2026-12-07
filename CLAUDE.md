@@ -28,7 +28,6 @@ we built it ourselves.
 **Key proof points (use these frequently in copy):**
 - $250M+ generated for clients in 2025 alone
 - 400+ successful vehicle giveaways fulfilled
-- 0 clients ever lost
 - Meta Agency Partner
 - Client: $240K → $4.65M net profit in 12 months
 - Client: $750K → $3.85M annual profit
@@ -119,7 +118,7 @@ will kill a giveaway campaign.
 - Gender: Predominantly male
 - Roles: Brand owner, marketing manager, influencer, content creator
 - Industry: Automotive, custom/performance vehicles, outdoor lifestyle
-- Revenue: $500K+ (average client: $12M/year, largest: $120M/year)
+- Revenue: $500K+ (average client: $7.5M/year, largest: $120M/year)
 - Social following: 500K+ (for influencer clients)
 - Location: USA
 
@@ -165,6 +164,7 @@ data-backed, results-obsessed
 - "Giveaway Growth System"
 
 **Never say:**
+- "Zero clients lost" / "never lost a client" — retired claim, do not use
 - "Synergy," "leverage" (as a verb), "innovative solutions"
 - Anything that sounds like a generic marketing agency
 - Overpromising without data to back it
@@ -414,7 +414,7 @@ leftlane-marketing-site/
 ## 12. Key Copy & Content Assets
 
 ### Headline Directions (Test These)
-- "We've Run 400 Giveaways. $250M Generated. Zero Clients Lost."
+- "We've Run 400 Giveaways. $250M Generated. 10 Years in the Game."
 - "The Only Turnkey Giveaway System That Fixes Your Business, Not Just Your Ads."
 - "Built for Brands That Are Serious About Profit."
 - "Stop Running Giveaways. Start Running a System."
@@ -430,8 +430,8 @@ your brand while we scale your revenue."
 | $250M+ | Revenue Generated in 2025 |
 | 400+ | Successful Giveaways |
 | 10 | Years in the Game |
-| 0 | Clients Ever Lost |
-| $12M | Average Client Revenue |
+| $7.5M | Average Client Revenue |
+| 100% | Referral Driven |
 | 3× | Average Revenue Multiplier |
 
 ### FAQ Content (Objection Handling)
@@ -476,7 +476,7 @@ and $30K cash. We changed over 50 lives through that brand.
 Then other brands started asking for help. Word spread about our results. Since then,
 we've driven just shy of $250M in revenue for our clients in 2025 alone — entirely
 through word of mouth. We've never spent a dollar marketing LeftLane. We've focused
-on being upfront, honest, and obsessively results-driven. We've never lost a client.
+on being upfront, honest, and obsessively results-driven.
 
 ---
 

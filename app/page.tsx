@@ -5,7 +5,7 @@ import styles from "./page.module.css";
 export const metadata: Metadata = {
   title: "LeftLane Marketing — The Giveaway Growth Engine | Vehicle Giveaway Agency",
   description:
-    "LeftLane Marketing is the industry's leading vehicle giveaway consultancy. $250M+ generated. 400+ giveaways. 0 clients lost. Apply to work with us.",
+    "LeftLane Marketing is the industry's leading vehicle giveaway consultancy. $250M+ generated. 400+ giveaways. 10 years in the game. Apply to work with us.",
 };
 
 /* ── Hero ────────────────────────────────────────────────── */
@@ -16,8 +16,8 @@ function Hero() {
         <p className={styles.label}>GIVEAWAY GROWTH CONSULTANCY</p>
         <h1 className={styles.heroHeadline}>
           We&rsquo;ve Run 400 Giveaways.{" "}
-          <span className={styles.accent}>$250M Generated.</span>{" "}
-          Zero Clients Lost.
+          <span className={styles.accent}>$375M Generated.</span>{" "}
+          10 Years in the Game.
         </h1>
         <p className={styles.heroSub}>
           LeftLane Marketing is the industry&rsquo;s most proven giveaway growth
@@ -30,10 +30,10 @@ function Hero() {
 
         <div className={styles.statStrip}>
           {[
-            { value: "$250M+", label: "Revenue Generated in 2025" },
+            { value: "$125M+", label: "Generated in 2026" },
             { value: "400+",   label: "Successful Giveaways" },
-            { value: "10",     label: "Years in the Game" },
-            { value: "0",      label: "Clients Ever Lost" },
+            { value: "$7.5M",  label: "Average Client Revenue" },
+            { value: "100%",   label: "Referral Driven" },
           ].map((s) => (
             <div key={s.label} className={styles.stat}>
               <span className={styles.statValue}>{s.value}</span>
@@ -167,7 +167,7 @@ function Results() {
     { value: "3× Revenue", sub: "↑ 5× Profit", label: "In first 12 months" },
     { value: "$250M+",     sub: null,  label: "Generated for clients in 2025" },
     { value: "400+",       sub: null,  label: "Successful giveaways fulfilled" },
-    { value: "0",          sub: null,  label: "Clients ever lost" },
+    { value: "$7.5M",      sub: null,  label: "Average client revenue" },
   ];
 
   return (

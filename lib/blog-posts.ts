@@ -25,7 +25,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: 'How to Run a Vehicle Giveaway: Complete Guide | LeftLane Marketing',
     metaDescription:
       'Learn how to run a profitable vehicle giveaway from the agency that\'s executed 400+ sweepstakes and generated $250M for clients. Real strategy, real numbers.',
-    content: `Vehicle giveaways are one of the highest-leverage revenue models in ecommerce. They can turn a $50K prize into millions in profit. They can also burn a brand to the ground if run without the right system. We have run over 400 of these campaigns. We have generated just shy of $250M for our clients in 2025 alone. We have never lost a client. This guide covers exactly how these campaigns work, why they fail, and what it takes to build one that actually scales your business.
+    content: `Vehicle giveaways are one of the highest-leverage revenue models in ecommerce. They can turn a $50K prize into millions in profit. They can also burn a brand to the ground if run without the right system. We have run over 400 of these campaigns. We have generated just shy of $250M for our clients in 2025 alone. This guide covers exactly how these campaigns work, why they fail, and what it takes to build one that actually scales your business.
 
 Most brands that try a vehicle giveaway fail not because the model is broken but because they treat it like a traditional promotion. They pick a prize they like, throw up a Shopify page, run some Facebook ads, and wonder why they are burning through budget with nothing to show for it. A vehicle giveaway is not a promotion. It is a full business model. It requires a system.
 

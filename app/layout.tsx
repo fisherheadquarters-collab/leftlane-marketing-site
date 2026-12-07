@@ -20,11 +20,11 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   title: "LeftLane Marketing — The Giveaway Growth Engine",
   description:
-    "LeftLane Marketing is the industry's most proven giveaway growth consultancy. $250M+ generated. 400+ giveaways. Zero clients lost.",
+    "LeftLane Marketing is the industry's most proven giveaway growth consultancy. $250M+ generated. 400+ giveaways. 10 years in the game.",
   openGraph: {
     title: "LeftLane Marketing — The Giveaway Growth Engine",
     description:
-      "The industry's leading vehicle giveaway consultancy. $250M+ generated. 400+ giveaways. 0 clients lost.",
+      "The industry's leading vehicle giveaway consultancy. $250M+ generated. 400+ giveaways. 10 years in the game.",
     url: "https://leftlanemarketingllc.com",
     type: "website",
     siteName: "LeftLane Marketing",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "LeftLane Marketing — The Giveaway Growth Engine",
     description:
-      "The industry's leading vehicle giveaway consultancy. $250M+ generated. 400+ giveaways. 0 clients lost.",
+      "The industry's leading vehicle giveaway consultancy. $250M+ generated. 400+ giveaways. 10 years in the game.",
     images: ["https://leftlanemarketingllc.com/images/leftlane-logo.png"],
   },
 };
